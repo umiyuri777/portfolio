@@ -1,7 +1,7 @@
 # Multi-stage build for a small final image
 
 # 1) Build stage
-FROM golang:1.22-alpine AS builder
+FROM golang:1.25-alpine AS builder
 WORKDIR /app
 
 # For HTTPS requests inside the app
@@ -19,7 +19,7 @@ ENV CGO_ENABLED=0
 RUN go build -o /server .
 
 # 2) Run stage
-FROM alpine:3.20
+FROM alpine:3.24
 WORKDIR /app
 
 # Copy binary and static files
