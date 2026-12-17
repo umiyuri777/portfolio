@@ -13,3 +13,31 @@ updates:
           - "*"
     commit-message:
       prefix: "ci"
+    reviewers:
+      - umiyuri777
+  - package-ecosystem: "gomod"
+    directory: "/"
+    schedule:
+      interval: "daily"
+      time: "09:00"
+      timezone: "Asia/Tokyo"
+    groups:
+      gomod:
+        patterns:
+          - "*"
+    reviewers:
+      - umiyuri777
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule: 
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Tokyo"
+    groups:
+      docker:
+        patterns:
+          - "*"
+    reviewers:
+      - umiyuri777
+
