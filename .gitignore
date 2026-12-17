@@ -1,2 +1,3 @@
 # Spotify credentials for local runs (see README)
 .env
+.DS_Store
